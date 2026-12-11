@@ -40,7 +40,7 @@
 \item<2-> Wie können wir mit dem Fakt umgehen, dass wir die Zahlen nicht beliebig genau speichern können, selbst in so häufig vorkommenden Fällen wie~\numberPi\ und~\numberE?%
 \item<3-> Wie gehen wir damit um, dass es reelle Zahlen gibt so groß wie~$10^{300}$ und so klein wie~$10^{-300}$?%
 \item<4-> In \python\ gibt es dafür den Datentyp~\pythonil{float}.%
-\item<5-> \pythonil{float} hat die selbe interne Struktur wie der Datentyp \cil{double} in \pgls{C}\scite{PSF:P3D:TPSL:NTIFC} -- er folgt dem \emph{64~Bit IEEE~Standard 754 Floating Point Number Layout}\scite{IEEE2019ISFFPA,H1997IS7FPN,G1991WECSSKAFPA}.%
+\item<5-> \pythonil{float} hat dieselbe interne Struktur wie der Datentyp \cil{double} in \pgls{C}\scite{PSF:P3D:TPSL:NTIFC} -- er folgt dem \emph{64~Bit IEEE~Standard 754 Floating Point Number Layout}\scite{IEEE2019ISFFPA,H1997IS7FPN,G1991WECSSKAFPA}.%
 \item<6-> Das Ziel ist es, dass wir eben genau Zahlen so groß wie~$10^{300}$ und so klein wie~$10^{-300}$ darstellen können\only<-6>{.}\uncover<7->{, aber das wir auch akzeptieren, dass wir~$10^{300}+10^{-300}$ nicht exakt erfassen können.}%
 \end{itemize}%
 \end{frame}%
@@ -56,7 +56,7 @@
 }%
 %
 \only<3-7>{%
-\item<3-> Mit 52~Bits können wir $52\log_2 10\approx 15$~bis 16~dezimale Ziffern darstellen.%
+\item<3-> Mit 52~Bits können wir $52/\log_2 10\approx 15$~bis 16~dezimale Ziffern darstellen.%
 }%
 %
 \only<4->{%
@@ -227,7 +227,7 @@ Dann könnten wir Zahlen von~$0$ bis~$0.001*(2^{52}-1)$ darstellen, und die klei
 }%
 %
 \only<-52>{%
-\item<51-> Aus der Schule wissen wir, dass $\arcsin{\sin x} = x$~$\forall x\in[-\frac{\numberPi}{2},\frac{\numberPi}{2}]$, also berechnen wir \pythonil{asin(sin(0.925))}\only<-51>{\dots}\uncover<52->{ und das Ergebnis stimmt genau.}%
+\item<51-> Aus der Schule wissen wir, dass $\arcsin{\sin x} = x$~$\forall x\in[-\frac{\numberPi}{2},\frac{\numberPi}{2}]$, also berechnen wir \pythonil{asin(sin(0.925))}\only<-51>{\dots}\uncover<52->{ und das Ergebnis ist~\pythonil{0.9250000000000002}, also fast genau~\pythonil{0.925}.}%
 }%
 %
 \only<-54>{%
@@ -440,11 +440,11 @@ Nehmen Sie \alert{niemals} an, dass sie genau sind\scite{PTVF2007NRTAOSC:EAAS,BH
 }%
 %
 \only<49-50>{%
-\item<49-> Wenn wir \pythonil{int(0.9)} aufrufen\only<-49>{\dots}\uncover<50->{, dann kommt~\pythonil{0} heraus, weil der Ganzzahlteil von~\pythonil{0.9} nämlich~\pythonil{1} ist.}%
+\item<49-> Wenn wir \pythonil{int(0.9)} aufrufen\only<-49>{\dots}\uncover<50->{, dann kommt~\pythonil{0} heraus, weil der Ganzzahlteil von~\pythonil{0.9} nämlich~\pythonil{0} ist.}%
 }%
 %
 \only<51-52>{%
-\item<51-> Wenn wir \pythonil{int(-0.9)} aufrufen\only<-51>{\dots}\uncover<52->{, dann kommt~\pythonil{0} heraus, weil der Ganzzahlteil von~\pythonil{-0.9} nämlich~\pythonil{1} ist.}%
+\item<51-> Wenn wir \pythonil{int(-0.9)} aufrufen\only<-51>{\dots}\uncover<52->{, dann kommt~\pythonil{0} heraus, weil der Ganzzahlteil von~\pythonil{-0.9} nämlich~\pythonil{0} ist.}%
 }%
 %
 \only<53-54>{%
@@ -535,7 +535,7 @@ Nehmen Sie \alert{niemals} an, dass sie genau sind\scite{PTVF2007NRTAOSC:EAAS,BH
 \item<4-> Es wäre auch falsch.%
 \item<5-> Ein \pythonilIdx{float} ist genau auf zwischen 15 und 16 Ziffern.%
 \item<6-> Die ersten 15~Nullen könnten vielleicht korrekt sein {\dots} die restlichen Ziffern wären aber genaugenommen \emph{undefiniert}.
- \item<7-> \python\ löst dieses Problem wir viele Programmiersprachen: mit der wissenschaftlichen Notation für Fließkommazahlen.%
+ \item<7-> \python\ löst dieses Problem wie viele Programmiersprachen: mit der wissenschaftlichen Notation für Fließkommazahlen.%
  \item<8-> Das ist eine Schreibweise für die Ein- und Ausgabe von Zahlen~(intern werden die Zahlen jedoch ganz normal nach dem IEEE~754~Standard\scite{IEEE2019ISFFPA,H1997IS7FPN} dargestellt).%
 \end{itemize}%
 \end{frame}%
@@ -642,7 +642,7 @@ Nehmen Sie \alert{niemals} an, dass sie genau sind\scite{PTVF2007NRTAOSC:EAAS,BH
 \item<37-> Es ust \python\ egal, ob wir \pythonil{float}-Werte in wissenschaftlicher Notation schreiben oder \inQuotes{normal} -- der Wert wird zur selben binären Darstellung gemapped.%
 \item<38-> Die wissenschaftliche Notation ist wieder nur ein Textformat für die Ein- und Ausgabe von (\pythonil{float}) Zahlen.%
 \item<39-> Ein \pythonil{float} \inQuotes{weiß nicht} wie es eingegeben wurde.%
-\item<40-> Bei der Ausgabe entscheided \python\ automatisch, welches das sinnvollste Format ist.%
+\item<40-> Bei der Ausgabe entscheidet \python\ automatisch, welches das sinnvollste Format ist.%
 %
 \end{itemize}%
 %

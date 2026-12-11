@@ -23,7 +23,7 @@
 \item<3-> Wir haben auch gelernt, dass der Datentyp~\pythonil{float} einen besonderen Wert hat, nämlich \inQuotes{Not a Number}, welcher als~\pythonilIdx{nan} geschrieben wird.%
 \item<4-> \pythonilIdx{None} wird in Situationen genutzt, in denen wir spezifizieren wollen, dass etwas keinen Wert hat.%
 \item<5-> Es ist kein \pythonil{int}, \pythonil{float}, \pythonil{str} oder \pythonil{bool}.%
-\item<6-> \pythonilIdx{None} ist nicht das selbe wie~\pythonil{0}, es ist nicht das selbe wie~\pythonilIdx{nan}, und es entspricht auch nicht dem leeren String~\pythonil{\"\"}.%
+\item<6-> \pythonilIdx{None} ist nicht dasselbe wie~\pythonil{0}, es ist nicht dasselbe wie~\pythonilIdx{nan}, und es entspricht auch nicht dem leeren String~\pythonil{\"\"}.%
 \item<7-> Es ist einfach \alert{nichts}.%
 \end{itemize}%
 \end{frame}%
@@ -58,15 +58,15 @@ Dann wird es wirklich ausgegeben.%
 \only<-14>{\item<13-> Ist \pythonil{None} gleich \pythonil{None}?\uncover<14->{ Ja. Das ist interessant, weil wir ja wissen, dass \pythonil{nan == nan} \pythonil{False} ergibt. Aber \pythonil{nan} ist ja auch \inQuotes{undefiniert} und \pythonil{None} ist \inQuotes{Nichts}.%
 }}%
 %
-\only<-16,21>{\item<15-> Der Operator \pythonil{is} prüft die Identität von Objekten: \pythonil{a is b} ist \pythonil{True}, wenn \pythonil{a} und \pythonil{b} das selbe Objekt sind~(nicht nur das gleiche). Testen wir mal \pythonil{1 is None}.\uncover<16->{ %
+\only<-16,21>{\item<15-> Der Operator \pythonil{is} prüft die Identität von Objekten: \pythonil{a is b} ist \pythonil{True}, wenn \pythonil{a} und \pythonil{b} dasselbe Objekt sind~(nicht nur das gleiche). Testen wir mal \pythonil{1 is None}.\uncover<16->{ %
 Das stimmt natürlich nicht.~(Und wir bekommen auch eine Warnung, dass die Frage an sich schon sinnlos ist.)%
 }}%
 %
-\only<-18,21>{\item<17-> \only<-20>{Der Operator \pythonil{is} prüft die Identität von Objekten: \pythonil{a is b} ist \pythonil{True}, wenn \pythonil{a} und \pythonil{b} das selbe Objekt sind~(nicht nur das gleiche). }Testen wir mal \pythonil{\"Hello World!\" is None}.\uncover<18->{ %
+\only<-18,21>{\item<17-> \only<-20>{Der Operator \pythonil{is} prüft die Identität von Objekten: \pythonil{a is b} ist \pythonil{True}, wenn \pythonil{a} und \pythonil{b} dasselbe Objekt sind~(nicht nur das gleiche). }Testen wir mal \pythonil{\"Hello World!\" is None}.\uncover<18->{ %
 Das stimmt natürlich nicht.~(Und wir bekommen auch eine Warnung, dass die Frage an sich schon sinnlos ist.)%
 }}%
 %
-\only<-21>{\item<19-> \only<-20>{Der Operator \pythonil{is} prüft die Identität von Objekten: \pythonil{a is b} ist \pythonil{True}, wenn \pythonil{a} und \pythonil{b} das selbe Objekt sind~(nicht nur das gleiche). }Testen wir nun \pythonil{None is None}.\uncover<20->{ %
+\only<-21>{\item<19-> \only<-20>{Der Operator \pythonil{is} prüft die Identität von Objekten: \pythonil{a is b} ist \pythonil{True}, wenn \pythonil{a} und \pythonil{b} dasselbe Objekt sind~(nicht nur das gleiche). }Testen wir nun \pythonil{None is None}.\uncover<20->{ %
 Das stimmt natürlich.%
 }}%
 %
@@ -134,7 +134,7 @@ Vergleiche mit Singletons wie \pythonil{None} müssen immer mit dem \pythonil{is
 \item<6-> Manche Funktionen haben optinionale Parameter~(kommt später) und man nimmt gerne~\pythonil{None} als Standardwert für diese.%
 \end{enumerate}%
 }%
-\item<7-> Der Operator \pythonil{a is b} prüft, ob zwei Werte \pythonil{a} und \pythonil{b} das selbe Objekt sind~(das gucken wir uns irgendwann viel später mal genauer an).%
+\item<7-> Der Operator \pythonil{a is b} prüft, ob zwei Werte \pythonil{a} und \pythonil{b} dasselbe Objekt sind~(das gucken wir uns irgendwann viel später mal genauer an).%
 \item<8-> Anders als für \pythonil{nan}, wo ja \pythonil{nan == nan} \pythonil{False} ergibt, gilt \pythonil{None is None} (und auch \pythonil{None == None})
 \end{itemize}%
 \end{frame}%

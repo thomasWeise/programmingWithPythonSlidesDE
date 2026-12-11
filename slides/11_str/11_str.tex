@@ -99,7 +99,7 @@ Der Text wird uns wieder ausgegeben.%
 \only<-44>{\item<43-> \pythonil{\"Hello\"[1:3]} ist der Substring, der beim zweiten Zeichen anfängt~(Index~1) und \alert{vor} dem vierten Zeichen~(Index~3) aufhört.\uncover<44->{ Also \pythonil{\"el\"}.%
 }}%
 %
-\only<-46>{\item<45-> Lassen wir einfach den zweiten Index weg, dann werden alle Zeichen bis zum Ende des Strings zurückgegeben.\uncover<46->{ \pythonil{\"Hello\"[2:]} ergibt also die Zeichen an den Indices 2, 3, 4, und~5, also \pythonil{\"llo\"}.%
+\only<-46>{\item<45-> Lassen wir einfach den zweiten Index weg, dann werden alle Zeichen bis zum Ende des Strings zurückgegeben.\uncover<46->{ \pythonil{\"Hello\"[2:]} ergibt also die Zeichen an den Indices 2, 3, und~4, also \pythonil{\"llo\"}.%
 }}%
 %
 \only<-48>{\item<47-> Wir können genausogut auch negative Indizes verwenden, die dann wieder von hinten Zählen.\uncover<48->{ \pythonil{\"Hello\"[1:-2]} started an Index~1 und hört \alert{vor} dem zweiten Zeichen von hinten~(Index~3) auf. Die Indizes im Originalstring gehen von~0 bis~5, wir haben also die Zeichen an den Indizes von~1 bis~2, demach also \pythonil{\"el\"}.%
@@ -242,7 +242,7 @@ Das Ersetzen funktioniert also nicht rekursiv, ersetzt also nicht in bereits ers
 \only<-42>{\item<41-> \pythonil{a.lower()} wandelt alle Großbuchstaben in \pythonil{a} in Kleinbuchstaben um und gibt das Ergebnis als neuen String zurück.\uncover<42->{ \pythonil{\"Hello World!\"} wird so zu \pythonil{\"hello world!\"}.%
 }}%
 %
-\only<-44>{\item<43-> \pythonil{a.upper()} wandelt alle Kleinbuchstaben in \pythonil{a} in Großbuchstaben um und gibt das Ergebnis als neuen String zurück.\uncover<44->{ \pythonil{\"Hello World!\"} wird so zu \pythonil{\"HELLOW WORLD\"}.%
+\only<-44>{\item<43-> \pythonil{a.upper()} wandelt alle Kleinbuchstaben in \pythonil{a} in Großbuchstaben um und gibt das Ergebnis als neuen String zurück.\uncover<44->{ \pythonil{\"Hello World!\"} wird so zu \pythonil{\"HELLO WORLD\"}.%
 }}%
 %
 \only<-46>{\item<45-> \pythonil{a.startswith(b)} gibt \pythonil{True} zurück wenn und nur wenn \pythonil{a} mit \pythonil{b} anfängt.\uncover<46->{ Und weil es \gls{caseSensitive} ist, ergibt das hier \pythonil{False}.%
@@ -330,7 +330,7 @@ Das Ersetzen funktioniert also nicht rekursiv, ersetzt also nicht in bereits ers
 \only<-8>{\item<7-> Wenn der Ausdruck \pythonil{str(4) + str(5)} ausgerechnet wird\only<-7>{\dots}\uncover<8->{, dann werden zuerst die beiden \pythonil{str}\nobreakdashes-Funktionen ausgerechnet, was dann \pythonil{\"4\" + \"5\"} ergibt. Dies ergibt dann wiederum~\pythonil{\"45\"}.%
 }}%
 %
-\only<-10>{\item<9-> Wir können nahezu beliebige Aufrufe von \pythonil{str(...)} mit anderen Strings und \pythonil{+} kombinieren.\uncover<10->{ Beispielsweise ist \pythonil{str(1 < 5)} das selbe wie \pythonil{str(True)}, was \pythonil{\"True\"} ergibt. \pythonil{str(1 + 5)} ist das selbe wie \pythonil{str(6)}, was dann \pythonil{\"6\"} ergibt. Alle Strings zusammen ergeben dann\dots%
+\only<-10>{\item<9-> Wir können nahezu beliebige Aufrufe von \pythonil{str(...)} mit anderen Strings und \pythonil{+} kombinieren.\uncover<10->{ Beispielsweise ist \pythonil{str(1 < 5)} dasselbe wie \pythonil{str(True)}, was \pythonil{\"True\"} ergibt. \pythonil{str(1 + 5)} ist dasselbe wie \pythonil{str(6)}, was dann \pythonil{\"6\"} ergibt. Alle Strings zusammen ergeben dann\dots%
 }}%
 %
 \end{itemize}%
@@ -499,7 +499,7 @@ Das Ersetzen funktioniert also nicht rekursiv, ersetzt also nicht in bereits ers
 \only<-9>{\item<8-> Die Funktion \pythonil{int(a)} wandelt einen Wert~\pythonil{a} eines anderen Datentypen in einen \pythonil{int}\nobreakdashes-Wert um. \pythonil{a}~könnte \DEzB\ ein String sein.\uncover<9->{ \pythonil{int(\"1111\")} ergibt daher den Integer~\pythonil{1111}.%
 }}%
 %
-\only<-11>{\item<10-> Die Funktion hat einen optionalen zweiten Parameter, der die Basis des zu benutzenden Zahlensystems angibt. Die bekannten Präfixe werden automatisch erkannt.\uncover<11->{ \pythonil{int(\"0x1111\", 16)} wandelt eine Hexdezimalzahl \textil{0x1111} um, es gilt $1*1+1*16+1*16^2+1*16^3=1+16+256+4096=4396$ und das ergibt daher den Integer~\pythonil{4369}.%
+\only<-11>{\item<10-> Die Funktion hat einen optionalen zweiten Parameter, der die Basis des zu benutzenden Zahlensystems angibt. Die bekannten Präfixe werden automatisch erkannt.\uncover<11->{ \pythonil{int(\"0x1111\", 16)} wandelt eine Hexdezimalzahl \textil{0x1111} um, es gilt $1*1+1*16+1*16^2+1*16^3=1+16+256+4096=4369$ und das ergibt daher den Integer~\pythonil{4369}.%
 }}%
 %
 \only<-13>{\item<12-> Die Funktion hat einen optionalen zweiten Parameter, der die Basis des zu benutzenden Zahlensystems angibt. Die bekannten Präfixe werden automatisch erkannt.\uncover<13->{ \pythonil{int(\"0b1111\", 2)} wandelt eine Binärzahl \textil{0b1111} um, es gilt $1*1+1*2+1*2^2+1*2^3=1+2+4+8=15$ und das ergibt daher den Integer~\pythonil{15}.%

@@ -83,7 +83,7 @@
 \only<-10>{\item<9-> Diesmal finden wir nichts nützliches.%
 \uncover<10->{ Wir könnten zwar auf \inQuotes{\pythonil{math} -- Mathematical functions} klicken und uns durch den ganzen Katalog mathematischer Funktionen durcharbeiten {\dots} aber das ist vielleicht zu umständlich.}%
 }%
-\only<-12>{\item<11-> Öffnen wir stattdessen eine Suchmaschen (hier:~\url{https://bing.com}) und geben die selbe Frage dort ein.%
+\only<-12>{\item<11-> Öffnen wir stattdessen eine Suchmaschine (hier:~\url{https://bing.com}) und geben dieselbe Frage dort ein.%
 \uncover<12->{ Gleich der erste Link sieht interessant aus.}%
 }%
 %
@@ -197,7 +197,9 @@
 \only<-9>{\item<9-> Sogar mit einem Beispiel!}%
 \only<-10>{\item<10-> Die vollständige Antwort ist lang und umständlich.}%
 \only<-11>{\item<11-> Sie beinhaltet aber auch die \textcolor{blue}{richtige Antwort}, die \pythonil{ceil}~Funktion.}%
-\only<-12>{\item<12-> Aber eben auch Fehler: \textcolor{red}{Like 2.0000000001, would ceil round it to 3? Probably not}.}%%
+\only<-12>{\item<12-> Aber eben auch Fehler: \textcolor{red}{Like 2.0000000001, would ceil round it to 3? Probably not}.%
+\only<-13>{\item<13-> Außerdem behauptet die Antwort fälschlich, \pythonil{math.ceil} liefere für \pythonil{float}-Eingaben ein \pythonil{float}; in \python~3 gibt es immer ein \pythonil{int} zurück.}
+}%%
 %
 \end{itemize}%
 %
@@ -229,7 +231,7 @@
 %
 \item Antworten, die wir von Webseiten, \pgls{AI}-Werkzeugen, oder anderen nicht-autoritativen Quellen bekommen, können falsch, unvollständig, oder veraltet sein.%
 %
-\item<2-> Wir dürfen nur Kode verwenden, den wir vollständig verstehen.\uncover<3->{ Wir dürfen niemals Funktionen vertrauen, deren offizelle Dokumentation wir nicht gelesen haben.}%
+\item<2-> Wir dürfen nur Kode verwenden, den wir vollständig verstehen.\uncover<3->{ Wir dürfen niemals Funktionen vertrauen, deren offizielle Dokumentation wir nicht gelesen haben.}%
 %
 \item<4-> Kode, den wir nicht mit unseren eigenen Worten erklären können, ist \alert{falsch}.%
 %

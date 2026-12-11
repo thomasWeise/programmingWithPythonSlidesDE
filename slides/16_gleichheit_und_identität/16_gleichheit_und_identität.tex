@@ -44,7 +44,7 @@
 %
 \item<7-> Sie können Jacke~$A$ in den Kleiderschrank tun. Wenn Sie sie morgen herausholen, können Sie die Jacke~$C$ nennen.%
 %
-\item<8-> Dann sind $A$ und $C$ zwei Namen für ein und das selbe Objekt. Es gilt \pythonil{A == C} und \pythonil{A is C}.%
+\item<8-> Dann sind $A$ und $C$ zwei Namen für ein und dasselbe Objekt. Es gilt \pythonil{A == C} und \pythonil{A is C}.%
 %
 \end{itemize}%
 \end{frame}%
@@ -77,7 +77,7 @@
 \item<2-> Jetzt haben wir eine dritte Variable~\pythonil{c}, die ein \pythonil{float}-Object referenziert, dass den gleichen Wert wie~\pythonil{a} speichert.%
 \item<3-> Weil es ein anderes Objekt ist, steht es auch woanders im Speicher.%
 %
-\item<4-> Setzen wir \pythonil{d = a}, dann zeigt \pythonil{d} auf das selbe (identische) \pythonil{float}-Object wie~\pythonil{a}, auf die selbe Speicherstelle.%
+\item<4-> Setzen wir \pythonil{d = a}, dann zeigt \pythonil{d} auf dasselbe (identische) \pythonil{float}-Object wie~\pythonil{a}, auf dieselbe Speicherstelle.%
 %
 \end{itemize}%
 %
@@ -97,7 +97,7 @@
 \parbox{0.334\paperwidth}{\small{%%
 \begin{itemize}%
 \only<-3>{%
-\item String-\glslink{literal}{Literale} werden gecached und wiederverwendet, Verbindungen von String-Literalen in einem Ausdruck werden gleich als String-Literale interpretiert -- \pythonil{a}, \pythonil{b}, und \pythonil{c} sind das selbe Objekt.%
+\item String-\glslink{literal}{Literale} werden gecached und wiederverwendet, Verbindungen von String-Literalen in einem Ausdruck werden gleich als String-Literale interpretiert -- \pythonil{a}, \pythonil{b}, und \pythonil{c} sind dasselbe Objekt.%
 }%
 \item<2-> \pythonil{d} wird in zwei Schritten berechnet, kommt nicht aus dem Cache, und ist daher ein anderes Objekt.%
 \item<3-> Implementationsspezifisch cached und wiederverwendet der \python-Interpreter kleine Integer-Werte~(\pythonil{e} und \pythonil{f}).%
@@ -118,7 +118,7 @@
 \item<2-> Gleichheit wird mit dem Operator~\pythonil{==} und Ungleichheit mit~\pythonil{!=} geprüft.%
 \item<3-> Identität wird mit dem Operator~\pythonil{is} und nicht-Identität mit~\pythonil{is not} geprüft.%
 \item<4-> Zwei separate Objekte können gleich oder ungleich sein, aber niemals identisch.%
-\item<5-> Zwei identische Objekte sind immer gleich, also \pythonil{A is B}$\Rightarrow$\pythonil{A == B}.%
+\item<5-> Zwei identische Objekte sind fast immer gleich, also gilt fast immer \pythonil{A is B}$\Rightarrow$\pythonil{A == B}~(bei der Fließkommazahl \pythonilIdx{nan} gilt es \DEzB\ nicht).%
 \end{itemize}%
 \end{frame}%
 %
